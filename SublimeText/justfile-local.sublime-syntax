@@ -1,0 +1,7 @@
+%YAML 1.2
+---
+version: 2
+extends: Packages/Just/Syntax/Just.sublime-syntax
+scope: source.just
+file_extensions:
+ - justfile.local
