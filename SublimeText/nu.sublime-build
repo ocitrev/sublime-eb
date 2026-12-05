@@ -18,7 +18,7 @@
       "cmd": [
         "nu.exe",
         "--config",
-        "$packages/User/no-ansi.nu",
+        "$packages/SublimeEB/no-ansi.nu",
         "$file"
       ]
     }
